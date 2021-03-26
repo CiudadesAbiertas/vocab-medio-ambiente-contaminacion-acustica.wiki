@@ -7,7 +7,7 @@
 
 * [Caso de uso 3: Factor de impacto en medioambiente y salud](https://github.com/CiudadesAbiertas/vocab-medio-ambiente-contaminacion-acustica/wiki/Caso-de-uso-3:-Factor-de-impacto-en-medioambiente-y-salud)
 
-* [Caso de uso 4: Regulación normativa](https://github.com/CiudadesAbiertas/vocab-transporte-bicicleta-publica/wiki/Caso-de-uso-4:--La-bicicleta-p%C3%BAblica-como-participante-en-el-dise%C3%B1o-urban%C3%ADstico)
+* [Caso de uso 4: Regulación normativa](https://github.com/CiudadesAbiertas/vocab-medio-ambiente-contaminacion-acustica/wiki/Caso-de-uso-4:-Regulaci%C3%B3n-normativa)
 
 * [Historias de Usuario](https://github.com/CiudadesAbiertas/vocab-medio-ambiente-contaminacion-acustica/wiki/Historias-de-Usuario)
 
